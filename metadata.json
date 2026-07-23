@@ -1,0 +1,6 @@
+{
+  "name": "AI Clinical Trial Patient Matcher",
+  "description": "An enterprise-grade healthcare demonstration application that matches patient Electronic Health Records with clinical trial protocols using Generative AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
